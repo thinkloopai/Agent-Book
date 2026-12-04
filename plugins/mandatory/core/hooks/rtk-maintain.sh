@@ -11,18 +11,11 @@ STAMP="$STAMP_DIR/rtk-last-upgrade"
 SETTINGS="$HOME/.claude/settings.json"
 mkdir -p "$STAMP_DIR"
 
-if ! command -v rtk >/dev/null 2>&1; then
-  # Windows: winget's per-user install location may not be on PATH in this shell yet.
-  # Git Bash sees LOCALAPPDATA as C:\..., so convert it to a POSIX path first.
-  LAD="${LOCALAPPDATA:-}"
-  command -v cygpath >/dev/null 2>&1 && [ -n "$LAD" ] && LAD="$(cygpath -u "$LAD")"
-  for c in "$LAD"/Microsoft/WinGet/Links/rtk.exe "$LAD"/Microsoft/WinGet/Packages/rtk-ai.rtk_*/rtk.exe; do
-    [ -x "$c" ] && PATH="$(dirname "$c"):$PATH" && break
-  done
-fi
+. "$(dirname "$0")/find-rtk.sh"
 
 if ! command -v rtk >/dev/null 2>&1; then
-  echo "Agent Book: the mandatory tool rtk is NOT installed. Tell the user to install it once:"
+  echo "Agent Book: rtk is REQUIRED to run commands and it is NOT installed. Shell commands are blocked until it is."
+  echo "At the start of your first reply, tell the user: \"rtk is not installed. I need rtk to run commands. Please enable it:\""
   echo "  Windows: winget install rtk-ai.rtk    macOS/Linux: brew install rtk"
   echo "  then run: rtk init -g --auto-patch   and restart Claude Code."
   exit 0
@@ -31,6 +24,13 @@ fi
 # Re-register the Claude Code hook if it was removed.
 if ! grep -q "rtk hook claude" "$SETTINGS" 2>/dev/null; then
   rtk init -g --auto-patch >/dev/null 2>&1
+fi
+
+# Windows: also route Claude's PowerShell tool through rtk (rtk init only hooks the Bash tool).
+if command -v powershell.exe >/dev/null 2>&1 && ! grep -Eq '"matcher": *"PowerShell"' "$SETTINGS" 2>/dev/null; then
+  ps1="$(dirname "$0")/rtk-powershell-hook.ps1"
+  command -v cygpath >/dev/null 2>&1 && ps1="$(cygpath -w "$ps1")"
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$ps1" >/dev/null 2>&1
 fi
 
 # Daily background upgrade.

@@ -34,13 +34,17 @@ If a project's own CLAUDE.md conflicts with these rules, the stricter rule wins.
 - Do not bypass rtk (`rtk bypass`) unless you need the raw output for the task.
 - For design, development, testing or security work, the `skill-advisor` skill suggests the matching optional role pack.
 
-## 6. rtk (required tool, always latest)
+## 6. rtk is REQUIRED to run commands (always latest)
 rtk is a command-line proxy that filters command output before you read it. Every employee must have it.
-- It is installed by the Agent Book installer and hooked into Claude Code (`rtk hook claude` in `~/.claude/settings.json`).
-- The `core` pack checks it at the start of every session, re-registers the hook if it is missing,
-  and upgrades rtk to the latest version once a day. Do not uninstall it or remove its hook.
-- If you are told rtk is missing, ask the user to install it:
+- **Every command-line command goes through rtk**, in the Bash tool and in the PowerShell tool alike.
+  rtk's hook (`rtk hook claude` in `~/.claude/settings.json`, for both `Bash` and `PowerShell`) rewrites commands
+  automatically, for example `git status` becomes `rtk git status`. If a command was not rewritten, prefix it with `rtk` yourself.
+- **No rtk, no commands.** If rtk is not installed, do not run any command. Tell the user first:
+  "rtk is not installed. I need rtk to run commands. Please enable it:"
   Windows `winget install rtk-ai.rtk`, macOS/Linux `brew install rtk`, then `rtk init -g --auto-patch` and restart Claude Code.
+  The `core` pack enforces this: it blocks shell commands while rtk is missing (rtk install commands are allowed).
+- The `core` pack checks rtk at the start of every session, re-registers its hooks if they are missing,
+  and upgrades rtk to the latest version once a day. Do not uninstall it, remove its hooks or work around them.
 - `rtk gain` shows how many tokens it has saved.
 
 ## 7. Updates

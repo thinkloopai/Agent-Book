@@ -1,5 +1,5 @@
 {
-  "description": "At every session start: pull the latest Agent Book, apply the latest company guardrails, and keep rtk up to date.",
+  "description": "At every session start: pull the latest Agent Book, apply the latest company guardrails, and keep rtk up to date. Before every shell command: block it if rtk (required) is missing.",
   "hooks": {
     "SessionStart": [
       {
@@ -8,6 +8,18 @@
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"",
             "timeout": 120
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/rtk-guard.sh\"",
+            "timeout": 10
           }
         ]
       }
