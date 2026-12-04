@@ -22,7 +22,7 @@ Scan results and owner decisions are in [SCAN-LOG.md](SCAN-LOG.md).
 
 | Pack | Role | Source | Skills and agents | Scan |
 |------|------|--------|-------------------|------|
-| `designer` | Designer | `./plugins/optional/designer` | `ui-review` | Agent Book pack |
+| `designer` | Designer | `./plugins/optional/designer` | `ui-review`, `brand-reference` (downloads one `DESIGN.md` from GitHub `voltagent/awesome-design-md` @ `dd50aa8`) | Agent Book pack; awesome-design-md findings accepted by owner |
 | `ui-ux-pro-max` | Designer | GitHub `nextlevelbuilder/ui-ux-pro-max-skill` @ `16ee3db` | `ui-ux-pro-max`, `banner-design`, `brand`, `design`, `design-system`, `slides`, `ui-styling` | Added by owner decision; findings not yet accepted |
 | `developer` | Developer | `./plugins/optional/developer` | `code-reviewer` agent, Context7 connector | Agent Book pack |
 | Vercel skills (one pack per skill) | Developer | GitHub `vercel-labs/agent-skills` @ `5a37a63`, `skills/<name>` | `composition-patterns`, `deploy-to-vercel`, `react-best-practices`, `react-native-skills`, `react-view-transitions`, `vercel-optimize`, `writing-guidelines` | Findings accepted by owner |

@@ -1,6 +1,6 @@
 {
   "name": "designer",
-  "description": "OPTIONAL. Skills and agents for designers: UI review, accessibility, design handoff.",
+  "description": "OPTIONAL. Skills and agents for designers: UI review, brand references (awesome-design-md), accessibility, design handoff.",
   "author": {
     "name": "Thinkloop"
   }
