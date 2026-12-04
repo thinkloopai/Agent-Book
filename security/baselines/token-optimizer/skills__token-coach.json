@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:d43ce2647fdbf64be9d76fbbcf687606d36b86c1e8cb1645a8233733fd58fdf7",
+      "rule_id": "AS1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:1b07f8f7b4d1c9643549efba3c2093ac40afa91717ca09060af25894a6a9f682",
+      "rule_id": "AS3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:79d3db61ffdecb67b60f9cf412866f092b7f76bae42e736849c6b647065ff856",
+      "rule_id": "RA2",
+      "file": "examples/coaching-session-heavy-setup.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

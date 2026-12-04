@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:7fe2e4d97a9ba51948f4bb7c5484671706d0251ebe0950f5c7406bbb6b365ada",
+      "rule_id": "AST4",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b06c7bc4c530c04df25ede898ecf4fd37c7e474c32e795d11c616732a913630e",
+      "rule_id": "AST4",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6a872b38eae5be8c9fdc2c6b31b8ef8520bd2bb4935512860ea723f5ce572808",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:d7795508a21ed9161f1ce7ed008fb73fd4f79fb697dc4b471b5b5f3af4b0e966",
+      "rule_id": "AS1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:d403f3489222e803e96246a87f6b7a6f991d91971bf190750b458c14e07889f0",
+      "rule_id": "AS3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:048a4a45b14ebe5fea3d818a99454376407b3b6dfd7cd09e682e040ba396b988",
+      "rule_id": "AS1",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e78434422447dfee9a2e0823994f6e0a6fb8fc628f823e81ede27761246cbbe7",
+      "rule_id": "AS1",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6e1e9c285b4305038fb61b68d1821228a6087ea98b6017d13e30625c935e9144",
+      "rule_id": "TM1",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:26fd4d3b78a8df68c36cf80145e382a445a93ff317d0949c37dc69fbbf90b9e5",
+      "rule_id": "YR4",
+      "file": "scripts/fleet.py",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

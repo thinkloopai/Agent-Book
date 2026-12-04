@@ -6,12 +6,12 @@ param([string[]]$Roles)
 $ErrorActionPreference = "Stop"
 
 # ---- Edit these when you add packs (keep in sync with .claude-plugin/marketplace.json) ----
-$Repo        = "YOUR-ORG/agent-book"
+$Repo        = "thinkloopai/Agent-Book"
 $Marketplace = "agent-book"
 $Mandatory   = @("core", "ponytail", "caveman", "token-optimizer")
 $MandatoryTools = @("rtk")   # programs, not plugins: installed below
 $Optional    = [ordered]@{
-    "designer"  = "UI review, accessibility, design handoff"
+    "designer"  = "UI review, UI UX Pro Max, accessibility, design handoff"
     "developer" = "Code review, library docs connector"
     "tester"    = "Test plans, bug reports"
     "security"  = "Secure code review, authorized pen testing"
@@ -93,6 +93,8 @@ if (-not $Roles) {
 foreach ($r in $Roles) {
     if (-not $Optional.Contains($r)) { Write-Host "Unknown role '$r', skipped." -ForegroundColor Yellow; continue }
     claude plugin install "$r@$Marketplace" --scope user
+    # Third-party packs that belong to a role
+    if ($r -eq "designer") { claude plugin install "ui-ux-pro-max@$Marketplace" --scope user }
 }
 
 Write-Host "`nDone. Restart Claude Code. Add more role packs any time with /plugin install <role>@$Marketplace" -ForegroundColor Green

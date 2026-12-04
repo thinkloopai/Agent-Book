@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:6f87341e3fc7acc65bd97120d90791d9283f88fd4a747ce7484fea540b3f54ef",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9730bd8a5fd34d884af1dee49787c342f4f1a16db5f29640d4e70d988a327e1b",
+      "rule_id": "AS1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a7308a2044222e0001e3dca772c51499c281c7e89c9e2a1003980f393f1b4635",
+      "rule_id": "AS3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

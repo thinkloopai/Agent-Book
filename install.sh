@@ -6,12 +6,12 @@
 set -euo pipefail
 
 # ---- Edit these when you add packs (keep in sync with .claude-plugin/marketplace.json) ----
-REPO="YOUR-ORG/agent-book"
+REPO="thinkloopai/Agent-Book"
 MARKETPLACE="agent-book"
 MANDATORY=(core ponytail caveman token-optimizer)
 # Mandatory tools (programs, not plugins) are installed below: rtk
 OPTIONAL=(designer developer tester security)
-OPTIONAL_DESC=("UI review, accessibility, design handoff" \
+OPTIONAL_DESC=("UI review, UI UX Pro Max, accessibility, design handoff" \
                "Code review, library docs connector" \
                "Test plans, bug reports" \
                "Secure code review, authorized pen testing")
@@ -84,6 +84,8 @@ fi
 for r in "${ROLES[@]+"${ROLES[@]}"}"; do
   if [[ " ${OPTIONAL[*]} " == *" $r "* ]]; then
     claude plugin install "$r@$MARKETPLACE" --scope user
+    # Third-party packs that belong to a role
+    case "$r" in designer) claude plugin install "ui-ux-pro-max@$MARKETPLACE" --scope user ;; esac
   else
     echo "Unknown role '$r', skipped."
   fi

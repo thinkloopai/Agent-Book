@@ -26,6 +26,7 @@ every pack is either **mandatory** or **optional**, and is grouped by **role**.
 | `token-optimizer` | Mandatory | Everyone | Third-party: token usage, cache timeout and session monitoring (PolyForm-Noncommercial, check license). **Accepted risk** |
 | `rtk` (tool) | Mandatory | Everyone | Third-party program, not a plugin: filters CLI output before Claude reads it. Installed by the installers (`winget`/`brew`) + `rtk init -g --auto-patch` |
 | `designer` | Optional | Designer | `ui-review` skill |
+| `ui-ux-pro-max` | Optional | Designer | Third-party UI/UX design intelligence (MIT). Installed with the designer role. **Not scanned** (owner decision) |
 | `developer` | Optional | Developer | `code-reviewer` agent, Context7 library docs connector |
 | `tester` | Optional | Tester / QA | `test-plan` skill |
 | `security` | Optional | Security / pen tester | `security-reviewer` agent |
@@ -80,7 +81,7 @@ Skip the question by naming roles: `install.ps1 -Roles developer,tester` or `bas
 
 **From inside Claude Code instead**
 ```
-/plugin marketplace add YOUR-ORG/agent-book
+/plugin marketplace add thinkloopai/Agent-Book
 /plugin install core@agent-book
 /plugin install ponytail@agent-book
 /plugin install caveman@agent-book
@@ -90,7 +91,7 @@ Skip the question by naming roles: `install.ps1 -Roles developer,tester` or `bas
 
 **Updates are offered once a day** (see [Updates](#updates)). To force one now: `/plugin marketplace update agent-book`.
 
-> The repo is private: you need access to the `YOUR-ORG` GitHub organization and must be signed in to git (`gh auth login`).
+> The repo is private: you need access to the `thinkloopai/Agent-Book` GitHub repo and must be signed in to git (`gh auth login`).
 
 ---
 
@@ -124,7 +125,7 @@ Nothing in the Agent Book is frozen. New versions are offered to employees, who 
 {
   "extraKnownMarketplaces": {
     "agent-book": {
-      "source": { "source": "github", "repo": "YOUR-ORG/agent-book" },
+      "source": { "source": "github", "repo": "thinkloopai/Agent-Book" },
       "autoUpdate": false
     }
   },

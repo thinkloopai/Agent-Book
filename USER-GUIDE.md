@@ -44,9 +44,9 @@ New roles can be added any time.
 
 Do these once, in order.
 
-1. **Replace placeholders.** Search the repo for `YOUR-ORG` (your GitHub organization) and `YOUR-COMPANY`
+1. **Replace placeholders.** The repo location is already set to `thinkloopai/Agent-Book`. Search the repo for `YOUR-COMPANY`
    (your company name) and replace them. They appear in the installers, README, guardrails and the catalog.
-2. **Create the GitHub repo.** Make a **private** repo named `agent-book` in your organization and push this folder to `main`.
+2. **GitHub repo.** The Agent Book lives in the **private** repo `thinkloopai/Agent-Book` (branch `main`).
 3. **Branch protection** (Settings → Branches → rule for `main`):
    - Require a pull request before merging.
    - Require the status check **`SkillSpector scan / scan`**, so a failing scan blocks the merge.

@@ -9,7 +9,7 @@ The company Agent Book has one mandatory pack (`core`, which is already installe
 
 | Role pack | Install command | Use it when the task involves |
 |-----------|-----------------|-------------------------------|
-| `designer` | `/plugin install designer@agent-book` | UI, UX, mockups, accessibility, design handoff |
+| `designer` | `/plugin install designer@agent-book` and `/plugin install ui-ux-pro-max@agent-book` | UI, UX, mockups, design systems, palettes, typography, accessibility, design handoff |
 | `developer` | `/plugin install developer@agent-book` | Writing, reviewing or debugging code, library docs |
 | `tester` | `/plugin install tester@agent-book` | Test plans, test cases, QA, bug reports |
 | `security` | `/plugin install security@agent-book` | Secure code review, threat modeling, authorized pen testing |

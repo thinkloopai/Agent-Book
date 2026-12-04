@@ -57,7 +57,7 @@
         "repo": "alexgreensh/token-optimizer",
         "sha": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0"
       },
-      "description": "MANDATORY. Monitors token usage, cache timeouts and session health. Third-party, PolyForm-Noncommercial-1.0.0 (check license). SkillSpector: CRITICAL, risk accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "description": "MANDATORY (core). Monitors token usage, cache timeouts and session health. Third-party, PolyForm-Noncommercial-1.0.0 (check license). Kept by owner decision 2026-12-04 (see SCAN-LOG.md).",
       "category": "mandatory",
       "tags": [
         "mandatory",
@@ -75,6 +75,22 @@
       "tags": [
         "optional",
         "designer"
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "sha": "16ee3db4d23d249c57e95f25f0517ab1d80ffd1d"
+      },
+      "description": "OPTIONAL (designer). UI/UX design intelligence: styles, palettes, font pairings, UX guidelines, charts and stack guidance. Third-party, MIT. Added without a SkillSpector scan by owner decision 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "designer",
+        "third-party",
+        "not-scanned"
       ]
     },
     {
