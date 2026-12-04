@@ -1,0 +1,111 @@
+{
+  "name": "agent-book",
+  "owner": {
+    "name": "YOUR-COMPANY"
+  },
+  "metadata": {
+    "description": "The company's central Agent Book. Mandatory packs install for every employee in every project; optional packs are chosen by role."
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/mandatory/core",
+      "description": "MANDATORY. Core skills every employee gets in every project: skill advisor, meeting notes, company guardrails CLAUDE.md.",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "core"
+      ]
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      },
+      "description": "MANDATORY. Token optimization via leaner code and task tracking. Third-party, MIT. SkillSpector: PASS (1 HIGH reviewed as false positive, 2026-12-04, commit ebd8654).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "core",
+        "third-party",
+        "token-optimization"
+      ]
+    },
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman",
+        "sha": "41d4d9afb04a62a4ced3285326998b44895493b1"
+      },
+      "description": "MANDATORY. Output-text token optimizer: terse responses, compression and stats. Third-party, Apache-2.0. SkillSpector: CRITICAL, risk accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "core",
+        "third-party",
+        "token-optimization",
+        "accepted-risk"
+      ]
+    },
+    {
+      "name": "token-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "alexgreensh/token-optimizer",
+        "sha": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0"
+      },
+      "description": "MANDATORY. Monitors token usage, cache timeouts and session health. Third-party, PolyForm-Noncommercial-1.0.0 (check license). SkillSpector: CRITICAL, risk accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "core",
+        "third-party",
+        "token-optimization",
+        "accepted-risk"
+      ]
+    },
+    {
+      "name": "designer",
+      "source": "./plugins/optional/designer",
+      "description": "OPTIONAL. Skills and agents for designers: UI review, accessibility, design handoff.",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "designer"
+      ]
+    },
+    {
+      "name": "developer",
+      "source": "./plugins/optional/developer",
+      "description": "OPTIONAL. Skills, agents and connectors for developers: code review, library docs.",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer"
+      ]
+    },
+    {
+      "name": "tester",
+      "source": "./plugins/optional/tester",
+      "description": "OPTIONAL. Skills and agents for QA and testers: test plans, bug reports.",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "tester"
+      ]
+    },
+    {
+      "name": "security",
+      "source": "./plugins/optional/security",
+      "description": "OPTIONAL. Skills and agents for security and authorized pen testing: secure code review, threat modeling.",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "security"
+      ]
+    }
+  ]
+}

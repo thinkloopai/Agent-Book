@@ -1,0 +1,16 @@
+{
+  "description": "At every session start: pull the latest Agent Book, apply the latest company guardrails, and keep rtk up to date.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\"",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}

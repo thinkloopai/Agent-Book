@@ -1,0 +1,7 @@
+{
+  "name": "security",
+  "description": "OPTIONAL. Skills and agents for security and authorized pen testing: secure code review, threat modeling.",
+  "author": {
+    "name": "YOUR-COMPANY"
+  }
+}

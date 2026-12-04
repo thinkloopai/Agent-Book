@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:8b0f01ed76dca1efd1a6103c1ea7bd18c689ca7a58f63944c09a0cb6a5f8c855",
+      "rule_id": "RP1",
+      "file": "caveman-init.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

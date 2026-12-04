@@ -1,0 +1,15 @@
+{
+  "_about": "Third-party packs whose SkillSpector HIGH/CRITICAL findings the repo owner explicitly accepted. The accepted findings are stored as baselines in security/baselines/<pack>/; new findings in later versions still fail.",
+  "caveman": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "CRITICAL 100 (caveman-compress: env to network flow, credential-path patterns; agents: curl installer, agent config access)",
+    "baselined_at_sha": "41d4d9afb04a62a4ced3285326998b44895493b1"
+  },
+  "token-optimizer": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "CRITICAL 100, 155 HIGH/CRITICAL, 20% coverage (exec(compile()), systemd keep-warm service, env to network flows); license PolyForm-Noncommercial",
+    "baselined_at_sha": "21c31fe1535c1283e9ab6cda9aa76bb28afef1c0"
+  }
+}

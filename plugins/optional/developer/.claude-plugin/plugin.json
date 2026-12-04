@@ -1,0 +1,7 @@
+{
+  "name": "developer",
+  "description": "OPTIONAL. Skills, agents and connectors for developers: code review, library docs.",
+  "author": {
+    "name": "YOUR-COMPANY"
+  }
+}

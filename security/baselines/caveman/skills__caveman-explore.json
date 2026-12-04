@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:7305e45df4c9f1bc1ec646b4915fc36d8af75dcaa74fefc5e28ab2f8e1607aba",
+      "rule_id": "EA5",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}
