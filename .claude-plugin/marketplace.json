@@ -1,7 +1,7 @@
 {
   "name": "agent-book",
   "owner": {
-    "name": "YOUR-COMPANY"
+    "name": "Thinkloop"
   },
   "metadata": {
     "description": "The company's central Agent Book. Mandatory packs install for every employee in every project; optional packs are chosen by role."

@@ -44,8 +44,8 @@ New roles can be added any time.
 
 Do these once, in order.
 
-1. **Replace placeholders.** The repo location is already set to `thinkloopai/Agent-Book`. Search the repo for `YOUR-COMPANY`
-   (your company name) and replace them. They appear in the installers, README, guardrails and the catalog.
+1. **Names (done).** The repo location is set to `thinkloopai/Agent-Book` and the company name to `Thinkloop`
+   in the installers, README, guardrails and the catalog.
 2. **GitHub repo.** The Agent Book lives in the **private** repo `thinkloopai/Agent-Book` (branch `main`).
 3. **Branch protection** (Settings → Branches → rule for `main`):
    - Require a pull request before merging.
