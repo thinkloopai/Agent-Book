@@ -26,10 +26,13 @@ every pack is either **mandatory** or **optional**, and is grouped by **role**.
 | `token-optimizer` | Mandatory | Everyone | Third-party: token usage, cache timeout and session monitoring (PolyForm-Noncommercial, check license). **Accepted risk** |
 | `rtk` (tool) | Mandatory | Everyone | Third-party program, not a plugin: filters CLI output before Claude reads it. Installed by the installers (`winget`/`brew`) + `rtk init -g --auto-patch` |
 | `designer` | Optional | Designer | `ui-review` skill |
-| `ui-ux-pro-max` | Optional | Designer | Third-party UI/UX design intelligence (MIT). Installed with the designer role. **Not scanned** (owner decision) |
+| `ui-ux-pro-max` | Optional | Designer | Third-party (MIT): UI/UX design intelligence plus `banner-design`, `brand`, `design`, `design-system`, `slides`, `ui-styling`. Installed with the designer role. Added by owner decision; scanned afterwards, see [SCAN-LOG.md](SCAN-LOG.md) |
 | `developer` | Optional | Developer | `code-reviewer` agent, Context7 library docs connector |
+| Vercel skills (7 packs: `composition-patterns`, `deploy-to-vercel`, `react-best-practices`, `react-native-skills`, `react-view-transitions`, `vercel-optimize`, `writing-guidelines`) | Optional | Developer | Third-party (vercel-labs, MIT), one pack per skill: React, React Native, composition, view transitions, Vercel deploy/optimize, writing guidelines. Installed with the developer role. **Findings accepted**, see [SCAN-LOG.md](SCAN-LOG.md) |
 | `tester` | Optional | Tester / QA | `test-plan` skill |
 | `security` | Optional | Security / pen tester | `security-reviewer` agent |
+
+The full list of what employees may install, and what is not allowed, is in [ALLOWLIST.md](ALLOWLIST.md).
 
 ### Folder layout
 

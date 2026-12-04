@@ -11,8 +11,9 @@ MARKETPLACE="agent-book"
 MANDATORY=(core ponytail caveman token-optimizer)
 # Mandatory tools (programs, not plugins) are installed below: rtk
 OPTIONAL=(designer developer tester security)
+DEVELOPER_SKILLS=(composition-patterns deploy-to-vercel react-best-practices react-native-skills react-view-transitions vercel-optimize writing-guidelines)   # third-party, one plugin per skill
 OPTIONAL_DESC=("UI review, UI UX Pro Max, accessibility, design handoff" \
-               "Code review, library docs connector" \
+               "Code review, library docs connector, React / Vercel skills" \
                "Test plans, bug reports" \
                "Secure code review, authorized pen testing")
 # -------------------------------------------------------------------------------------------
@@ -85,7 +86,10 @@ for r in "${ROLES[@]+"${ROLES[@]}"}"; do
   if [[ " ${OPTIONAL[*]} " == *" $r "* ]]; then
     claude plugin install "$r@$MARKETPLACE" --scope user
     # Third-party packs that belong to a role
-    case "$r" in designer) claude plugin install "ui-ux-pro-max@$MARKETPLACE" --scope user ;; esac
+    case "$r" in
+      designer)  claude plugin install "ui-ux-pro-max@$MARKETPLACE" --scope user ;;
+      developer) for s in "${DEVELOPER_SKILLS[@]}"; do claude plugin install "$s@$MARKETPLACE" --scope user; done ;;
+    esac
   else
     echo "Unknown role '$r', skipped."
   fi

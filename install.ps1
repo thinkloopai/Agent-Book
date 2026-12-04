@@ -4,15 +4,18 @@
 #   powershell -ExecutionPolicy Bypass -File install.ps1 -Roles developer,tester
 param([string[]]$Roles)
 $ErrorActionPreference = "Stop"
+# "-File install.ps1 -Roles a,b" passes "a,b" as ONE string: split it.
+if ($Roles) { $Roles = @($Roles | ForEach-Object { $_ -split "," } | ForEach-Object { $_.Trim() } | Where-Object { $_ }) }
 
 # ---- Edit these when you add packs (keep in sync with .claude-plugin/marketplace.json) ----
 $Repo        = "thinkloopai/Agent-Book"
 $Marketplace = "agent-book"
 $Mandatory   = @("core", "ponytail", "caveman", "token-optimizer")
+$DeveloperSkills = @("composition-patterns", "deploy-to-vercel", "react-best-practices", "react-native-skills", "react-view-transitions", "vercel-optimize", "writing-guidelines")   # third-party, one plugin per skill
 $MandatoryTools = @("rtk")   # programs, not plugins: installed below
 $Optional    = [ordered]@{
     "designer"  = "UI review, UI UX Pro Max, accessibility, design handoff"
-    "developer" = "Code review, library docs connector"
+    "developer" = "Code review, library docs connector, React / Vercel skills"
     "tester"    = "Test plans, bug reports"
     "security"  = "Secure code review, authorized pen testing"
 }
@@ -94,7 +97,8 @@ foreach ($r in $Roles) {
     if (-not $Optional.Contains($r)) { Write-Host "Unknown role '$r', skipped." -ForegroundColor Yellow; continue }
     claude plugin install "$r@$Marketplace" --scope user
     # Third-party packs that belong to a role
-    if ($r -eq "designer") { claude plugin install "ui-ux-pro-max@$Marketplace" --scope user }
+    if ($r -eq "designer")  { claude plugin install "ui-ux-pro-max@$Marketplace" --scope user }
+    if ($r -eq "developer") { foreach ($s in $DeveloperSkills) { claude plugin install "$s@$Marketplace" --scope user } }
 }
 
 Write-Host "`nDone. Restart Claude Code. Add more role packs any time with /plugin install <role>@$Marketplace" -ForegroundColor Green

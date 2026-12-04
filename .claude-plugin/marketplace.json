@@ -104,6 +104,125 @@
       ]
     },
     {
+      "name": "composition-patterns",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/composition-patterns",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). React composition patterns: compound components, lifting state, context interfaces. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "deploy-to-vercel",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/deploy-to-vercel",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). Deploy apps to Vercel. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "react-best-practices",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/react-best-practices",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). React and Next.js performance best practices. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "react-native-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/react-native-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). React Native and Expo best practices. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "react-view-transitions",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/react-view-transitions",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). React View Transitions API patterns. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "vercel-optimize",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/vercel-optimize",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). Vercel performance and cost optimization. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
+      "name": "writing-guidelines",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/writing-guidelines",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      },
+      "description": "OPTIONAL (developer). Writing style guidelines. Third-party (vercel-labs/agent-skills), MIT. SkillSpector: findings reviewed and accepted by owner 2026-12-04 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "developer",
+        "third-party",
+        "vercel-skills"
+      ]
+    },
+    {
       "name": "tester",
       "source": "./plugins/optional/tester",
       "description": "OPTIONAL. Skills and agents for QA and testers: test plans, bug reports.",
