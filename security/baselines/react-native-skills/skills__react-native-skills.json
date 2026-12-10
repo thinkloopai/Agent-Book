@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.9",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:91d2371ed36ab7bbe01ce3d2092fa0d88470e9b0e1a1c00ecd84a5034e5fc9ce",
+      "rule_id": "RP1",
+      "file": "AGENTS.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:449839dd785a84cf93995f90ed1dc69fa5138785ee7edf23dcd84960069a76bc",
+      "rule_id": "RP1",
+      "file": "rules/fonts-config-plugin.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e1fe012785612f30be5df3d898fbf040b56e2ce445060d3516f017c5e815a21d",
+      "rule_id": "P4",
+      "file": "AGENTS.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:19e780e1aba475d502220263bc1b3a8394e33b9d3dcb0c7db004d69ced9b2447",
+      "rule_id": "P4",
+      "file": "rules/navigation-native-navigators.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:0cd2e26a8172c0acb34e65e06ad4d15af6bcc36bd78a6877938de8839d8d8685",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}
