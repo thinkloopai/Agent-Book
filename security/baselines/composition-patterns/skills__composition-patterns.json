@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.9",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:61dc7c7d982958748c61fd97d4c89bbd8951e7fcf3528bf07764d19f673d411f",
+      "rule_id": "MP3",
+      "file": "README.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

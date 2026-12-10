@@ -47,16 +47,24 @@ def load_plugins() -> list:
     return json.loads(MARKETPLACE.read_text(encoding="utf-8"))["plugins"]
 
 
+def source_url(src: dict) -> str:
+    """Git URL of a third-party source (`github` or `git-subdir`)."""
+    kind = src.get("source")
+    if kind == "github":
+        return f"https://github.com/{src['repo']}.git"
+    if kind in ("git-subdir", "url", "git"):
+        return src["url"]
+    raise ValueError(f"Unsupported source type: {kind}")
+
+
 def fetch(plugin: dict, tmp: Path, sha: str | None = None) -> Path:
-    """Return the pack's folder: local path, or the GitHub repo checked out at `sha` (default: pinned sha)."""
+    """Return the pack's folder: local path, or the repo checked out at `sha` (default: pinned sha)."""
     src = plugin["source"]
     if isinstance(src, str):
         return (ROOT / src).resolve()
-    if src.get("source") != "github":
-        raise ValueError(f"Unsupported source for {plugin['name']}: {src}")
+    url = source_url(src)
     sha = sha or src.get("sha")
     dest = tmp / f"{plugin['name']}-{(sha or 'head')[:12]}"
-    url = f"https://github.com/{src['repo']}.git"
     if sha:
         git = ["git", "-C", str(dest)]
         dest.mkdir(parents=True)
@@ -68,18 +76,57 @@ def fetch(plugin: dict, tmp: Path, sha: str | None = None) -> Path:
     return dest / src.get("path", "")
 
 
+def _paths(pack: Path, manifest: dict, key: str, default: str) -> list:
+    """Folders/files a plugin declares for `key` in plugin.json (string or list), plus the default folder."""
+    val = manifest.get(key)
+    vals = [val] if isinstance(val, str) else list(val or []) if isinstance(val, list) else []
+    out = [(pack / v).resolve() for v in vals if isinstance(v, str)]
+    out.append((pack / default).resolve())
+    seen, uniq = set(), []
+    for o in out:
+        if o not in seen and o.exists():
+            seen.add(o)
+            uniq.append(o)
+    return uniq
+
+
 def targets(pack: Path):
-    """Yield (label, path) for every part of a pack that gets scanned."""
-    skills = pack / "skills"
-    if skills.is_dir():
-        for d in sorted(p for p in skills.iterdir() if (p / "SKILL.md").is_file()):
-            yield f"skills__{d.name}", d
-    if (pack / "hooks").is_dir() and any((pack / "hooks").iterdir()):
-        yield "hooks", pack / "hooks"
+    """Yield (label, path) for every part of a pack that gets scanned.
+
+    Reads .claude-plugin/plugin.json so custom component paths (e.g. "skills": "./.claude/skills/")
+    are scanned too. A pack that is itself a single skill (SKILL.md at its root, e.g. a git-subdir pack)
+    is scanned as one skill.
+    """
+    manifest = {}
+    mf = pack / ".claude-plugin" / "plugin.json"
+    if mf.is_file():
+        try:
+            manifest = json.loads(mf.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            manifest = {}
+    if (pack / "SKILL.md").is_file():
+        yield f"skills__{pack.name}", pack
+    for base in _paths(pack, manifest, "skills", "skills"):
+        if (base / "SKILL.md").is_file() and base != pack:
+            yield f"skills__{base.name}", base
+            continue
+        if base.is_dir():
+            for d in sorted(p for p in base.iterdir() if (p / "SKILL.md").is_file()):
+                yield f"skills__{d.name}", d
+    hooks = manifest.get("hooks")
+    hook_paths = _paths(pack, manifest, "hooks", "hooks") if isinstance(hooks, (str, list)) else \
+        [p for p in [(pack / "hooks").resolve()] if p.is_dir()]
+    for h in hook_paths:
+        if h.is_file() or any(h.iterdir()):
+            yield ("hooks" if h.name == "hooks" else f"hooks__{h.name}"), h
     for sub in ("agents", "commands"):
-        if (pack / sub).is_dir():
-            for md in sorted((pack / sub).glob("*.md")):
+        for base in _paths(pack, manifest, sub, sub):
+            files = [base] if base.is_file() else sorted(base.glob("*.md"))
+            for md in files:
                 yield f"{sub}__{md.name}", md
+    mcp = pack / ".mcp.json"
+    if mcp.is_file():
+        yield "mcp", mcp
 
 
 def scan_pack(plugin: dict, pack: Path, exe: str, llm: bool = False, write_baselines: bool = False) -> list:
@@ -109,6 +156,9 @@ def scan_pack(plugin: dict, pack: Path, exe: str, llm: bool = False, write_basel
         if code:
             print(f"\n--- {name} / {label}: {status} ---\n{res.stderr.strip()[-2000:]}")
         results.append((label, status, code))
+    if not results:
+        print(f"\n--- {name}: ERROR, nothing to scan (no skills, agents, commands, hooks or connectors found) ---")
+        results.append(("(nothing found)", "ERROR (nothing scanned)", 2))
     return results
 
 

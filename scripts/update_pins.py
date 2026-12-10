@@ -17,11 +17,11 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scan_all import MARKETPLACE, fetch, scan_pack, skillspector  # noqa: E402
+from scan_all import MARKETPLACE, fetch, scan_pack, skillspector, source_url  # noqa: E402
 
 
-def latest_sha(repo: str) -> str:
-    out = subprocess.run(["git", "ls-remote", f"https://github.com/{repo}.git", "HEAD"],
+def latest_sha(url: str) -> str:
+    out = subprocess.run(["git", "ls-remote", url, "HEAD"],
                          capture_output=True, text=True, check=True).stdout
     return out.split()[0]
 
@@ -33,14 +33,18 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         for plugin in catalog["plugins"]:
             src = plugin["source"]
-            if not isinstance(src, dict) or src.get("source") != "github":
+            if not isinstance(src, dict) or src.get("source") not in ("github", "git-subdir"):
                 continue
-            new = latest_sha(src["repo"])
+            if plugin.get("autoUpdate") is False or "not-scanned" in plugin.get("tags", []):
+                print(f"{plugin['name']}: held (findings not accepted by the owner), not auto-updated")
+                continue
+            new = latest_sha(source_url(src))
             if new == src.get("sha"):
                 print(f"{plugin['name']}: up to date ({new[:7]})")
                 continue
             print(f"{plugin['name']}: new commit {new[:7]} (pinned {str(src.get('sha'))[:7]}), scanning...")
             results = scan_pack(plugin, fetch(plugin, Path(tmp), sha=new), exe)
+            # Any non-zero code blocks the update: 1 = new risk, 2 = scan error or nothing scanned.
             failed = [f"{label}: {status}" for label, status, code in results if code]
             if failed:
                 blocked.append((plugin["name"], new, failed))

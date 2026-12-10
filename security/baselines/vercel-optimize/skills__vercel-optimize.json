@@ -1,0 +1,121 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.9",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:5597cd458a639ff4c389bfcd67a358dc27552bdba2b287ed837e811e0b5a1a73",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c329c07cb25929932d6c7e6e18cf129300d3da3ead000719e6b6e97aa8e0e558",
+      "rule_id": "RP1",
+      "file": "AGENTS.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:39ee5c691567199c01a90e748fd843f6b513a8543f1d5ca045dc48a3128c55d6",
+      "rule_id": "RP1",
+      "file": "README.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:59bf5d5b79c4160655563bbd60cbebea8f330a27147c56acb51cf765654d80a9",
+      "rule_id": "EA2",
+      "file": "references/doctrine.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b1986e5b289d73a47efa65f4673a70ba0c97ad9fd231d6203c7048a67fe3f94d",
+      "rule_id": "EA2",
+      "file": "references/support-topics/image-optimization-cost-control.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c0bea92e2bf207acb3844fdf79505d11437fd9cdf97b2c750e1ebe1999c0fbc2",
+      "rule_id": "EA2",
+      "file": "references/support-topics/next-image-lcp-preload-sizes.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:8627bb52b4dd78644f537b88d5040eb53355916ab02eb72e3a25aa1a7c9d730d",
+      "rule_id": "P6",
+      "file": "lib/support-topics.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:540b7df5849e7cb3579198e44192cb6a6d1a236f4ae27995e7d595a1dad3cb68",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:7d0360cd3ff1440a31a56d21fda59346fb4f1fa0c0ebd9a2646a72e228b2c944",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9b7326be24fa3cef68340d2b44c8f5c99b3fac01f3dba4eb58d13315a4cc9ac7",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ec7c3b2a4eac5562587a3a582f5b66b919a1a18bc57a46dd580733c4337cfbcc",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3fa12c0b9bfc7ff4cc70d4fd6b8e06a4a7d63b2474fc3460bf9215040995d792",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3ec17863a78e16ecf85cd1e877951137cd4b1b8f85e46b0e0afde7898ef7f0f9",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:1eb8db931fe8308773a26eba3774730ac745c9218af0621b9dd2952c06df5bc3",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:bbb57496d75e6e5155eca3143500b54df177e558c384f68b1a9e2cb7461fe3d7",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:d239b0a857b0d64195bd703a66a7948d2c1a59c438a1b1a51a249955aa99a490",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c07e2cd3b409335eed7cb366c417f422ab7bb2b12a20c8e48fb78135edcde7ca",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:55f86f4b6d1c5a6b652c4c80d57e5660ca6f0e937615f6a0726fa70eb3ef9743",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9f93eeb0fa6d9c598c869173c90365240bc53863d60f5235e452f46eb84ff348",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

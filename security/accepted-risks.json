@@ -17,6 +17,31 @@
     "pinned_sha": "16ee3db4d23d249c57e95f25f0517ab1d80ffd1d",
     "accepted_by": "repo owner",
     "date": "2026-12-04",
-    "scan": "NOT SCANNED: owner explicitly chose to add it without a SkillSpector scan"
+    "scan": "NOT SCANNED: owner explicitly chose to add it without a SkillSpector scan",
+    "note": "2026-12-10: auto-update had moved it to 9ea32ac unscanned (scanner bug); pinned back. Held from auto-update (tag not-scanned) until the owner accepts its findings and baselines are written."
+  },
+  "react-best-practices": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "HIGH findings reviewed as false positives (see SCAN-LOG.md); baselines written 2026-12-10",
+    "baselined_at_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+  },
+  "vercel-optimize": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "HIGH findings reviewed as false positives (see SCAN-LOG.md); baselines written 2026-12-10",
+    "baselined_at_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+  },
+  "react-native-skills": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "HIGH findings reviewed as false positives (see SCAN-LOG.md); baselines written 2026-12-10",
+    "baselined_at_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+  },
+  "composition-patterns": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-04",
+    "scan": "HIGH findings reviewed as false positives (see SCAN-LOG.md); baselines written 2026-12-10",
+    "baselined_at_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
   }
 }
