@@ -22,7 +22,7 @@
       "source": {
         "source": "github",
         "repo": "DietrichGebert/ponytail",
-        "sha": "2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb"
+        "sha": "14f133a35df6c6e629faaec19135c0aa79d05665"
       },
       "description": "MANDATORY. Token optimization via leaner code and task tracking. Third-party, MIT. SkillSpector: PASS (1 HIGH reviewed as false positive, 2026-12-04, commit ebd8654).",
       "category": "mandatory",
