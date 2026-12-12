@@ -22,7 +22,7 @@
       "source": {
         "source": "github",
         "repo": "DietrichGebert/ponytail",
-        "sha": "14f133a35df6c6e629faaec19135c0aa79d05665"
+        "sha": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
       },
       "description": "MANDATORY. Token optimization via leaner code and task tracking. Third-party, MIT. SkillSpector: PASS (1 HIGH reviewed as false positive, 2026-12-04, commit ebd8654).",
       "category": "mandatory",
@@ -82,7 +82,7 @@
       "source": {
         "source": "github",
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "sha": "95b29e8302d486bb41278b3e0d3602637d7e059a"
+        "sha": "d638695a5f42a9ccf347025b6703872183d86f1d"
       },
       "description": "OPTIONAL (designer). UI/UX design intelligence: styles, palettes, font pairings, UX guidelines, charts and stack guidance. Third-party, MIT. Added without a SkillSpector scan by owner decision 2026-12-04 (see SCAN-LOG.md).",
       "category": "optional",
