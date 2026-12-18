@@ -43,5 +43,29 @@
     "date": "2026-12-04",
     "scan": "HIGH findings reviewed as false positives (see SCAN-LOG.md); baselines written 2026-12-10",
     "baselined_at_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+  },
+  "graphify": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-18",
+    "scan": "CRITICAL 100, 7 HIGH (TM1, AR2, AE1; false positives); MCP server via uvx not scanned",
+    "baselined_at_sha": "c07e1e5d635b12ef69eee3e6b0df28306e89d0ab"
+  },
+  "archify": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-18",
+    "scan": "CRITICAL 100 (archify, about 25 HIGH) and HIGH 64 (archify-pr); not reviewed line by line, about 30 MB vendored code",
+    "baselined_at_sha": "694919b8b402137380e97b4f65f0f9ae244cf622"
+  },
+  "shannon": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-18",
+    "scan": "CRITICAL 83, 4 HIGH (E2, PE3; false positives); license AGPL-3.0",
+    "baselined_at_sha": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0"
+  },
+  "archify-pr": {
+    "accepted_by": "repo owner",
+    "date": "2026-12-18",
+    "scan": "HIGH 64, 1 HIGH (AE1); same repo as archify",
+    "baselined_at_sha": "694919b8b402137380e97b4f65f0f9ae244cf622"
   }
 }
