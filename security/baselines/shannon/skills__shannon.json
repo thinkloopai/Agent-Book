@@ -1,0 +1,445 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:aaabfb584812b7ad0fb8923b6f7aef0538159fd34a1f50c2a335086015b5b3e4",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b1f5e23414582ee25e1bc447569031d3851af53b2c7a76ca2acb761116047be9",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:82703360ac319a7e910e5a82d940ca96a63b38574fa4ae172b44b6e78a06143b",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ee9a232e58703e0f1962dfbb124799fc8b6e15e1e9dde305663851b5c5ffe541",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:918f1086fa2d53b97338e45afa1a826bdeb58f5b22343283342e655b0ee6d80f",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:bfd30b7312a039d59f059f68516fc172426c27245fed7b86a1efa7fcb25369c0",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c373ad03939073ed74b9b3b8c7e670355aa07f602f3230f3c9edb637d5fde0ae",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:4acf3df961d501877e4064400654bf135f1f8d8386b0f9ee202e12779ac719ce",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:731ca8966effebdecccee1004653de9347fc15620c10848e9d0ec81d7d603551",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:765d6a41bba9de3b1ddaf15bdb43be174874332f41906c0c22a4cfef5984d120",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:16ebf51f340f5b728b341ea300fee96bf23ebab9e6b9d96f3c09550fd964b1b5",
+      "rule_id": "RP1",
+      "file": "references/config-template.yaml",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:dda46564330f72fcb9f1d2050baa46ae0f8a0dd1529e40bb582cd536d3cf755b",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a0ae07312984139a58e25c8f7fd6e305c9c7d3ac165570af44c29725367c3968",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a2aaa0442f4cf11745f444087b23f098aa1d99b4f401213d6fdd8be43c163d4e",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:1f67778375598288646e5be0c8a4867e3edcf7e8b2dcb9934cd038ea3d9e4b17",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:34a85391ea05cf4d0d4417e04329a83c964f0a50126017972a44f6df37450254",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b7c884a952fdd838144f9a2929700ab0adb5a0972c1a046051400d1b9fbf89ca",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9fde5acd57de12e1dde455a9bbb4fb4947697f49334a799941765d638a96cdf1",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c064b5378bd757969966b12e76773fcfb1cc9e1b9d4585d9f30acdd18343e688",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9d07ab22a7e9f1a6c2a3381cbe25f70f225529efa9e1b3d0af83978b209c04d8",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:d0389a5a9046adb202b3d964fc6b5232abf124518a0ab54f8ba8fca641b8b22a",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3291eac06893a52dc74840e1b4c83ea3e2c5c3bccf9b7d01301a00f263226111",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:624bff18f5982ba5aa0902894d8768b35ed56978a973491ef679f7001c07c601",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:4354d3c39c7a0aa81852ea5d717eae63b573d627182940ad6e0af389e19c9699",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:4dc3e93f1d24929cda8b835103b6e87a3379b75db7f38f3f885bb11529f8812c",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:2107533a8cd9d1ad252feee82f202814b3765442deb586eec3f3e353e9bf805e",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:5cfef616944d16c454d55f9cea25acbe193ce6d7a3c7d70173e9a9e420557870",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ec4717047008b0b563f40128e8395c3e7020af87fb4957e0791915d9925e97d4",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a2fa1cfbbb5df2e9ce09264d94b40afe646486e50788159858fa9fef52f7fb15",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c78ff891d583da080400a452d369bbfd3323852f7835b31b4cc8f190676c52dc",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:97e1231b0d581ab8472b829014af0a050b5869d0f2cee034ab71257385306913",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3ef82d45e71255e667ac97e6e2ef014cb3e14e7da449258c3e96a781b2b18243",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:38f43b8ca949094165b3ab3829dc38ad93a493aabc0f823c4f7122305706ae0e",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:8e3fcde8055f7c7ede1613a2b837095631900b52ca33e05abf4109846c8e8f21",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:5bf4b3a91141fa45349307f894f8906b827a421589cb90481d592399b7078d83",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:476f63523d2eefaf0d9324ec9de3ef17b056083e2d9d0ae7df425d4478189b6a",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:732a3c2df3509a621397632f377a7ead073be2242038d8322f6735417aa7f683",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:06dcd56a153dd100b4ae60b143a765a3e8ff92f9598e23944dbc1b484a650bac",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c44f73b88c7c57695b4b90825a0dc82271c43f06481afd8b3e9e88ccbb8a868b",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:21e3b6da126e378c685d015b1d09433f2c2596be63e0838ca5c01b6842b3bb70",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:dd6d585018eee9165d49ff5b1c20df84226338fc83e6969ffe9b4d68aac13cea",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3ca060a95e9b6408fc779c2e36c11009224e274c8a7d5797eae2cceb9731456e",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6d98a17e9991448653ffc2c46c58f19e9927d01f1d216ad13d74cbca7a19cbe7",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:64bd978202ca660bf6649158924776d78577a4c8980a2e58b00af6b6b2a682b8",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b38532535ba4eed4c1ddcec2f9992e0ef0fd483f13d9e7f502916c06cd01be0b",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:afdfcc42c3cd67bc11769b0b1f8022f85cc9c9196234c485ddd9c6add40d44b9",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a0182cd21ba64e785cc303b0955eba8deee1eb4982067d66388e167e3a50e831",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c213598d9c71cbda21e1c612e2b6e081b8439d4198cb5a7880badf858d68e486",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ca9cf6dc87f426c19b39695b0f9db1828e54916144d798585a04fc13a92837f1",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:28f6d42d8699beadaaf6d7da63214d530edd88b3c6fa2ed7ca68524a6e6afe19",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:f65da07be8248258c72d6968f3355a9e7f97c109a880dab57f1f894dfeeca5d5",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:da50fd4f0041d682a885f9aa1f5c658fc65134b64d7095bde2e75c3ac0af8a70",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:d6d9a20d409f934ce81b7f594e1e6650aa103000d127199e8f74a563f025db12",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:5181bdd541c7010b79d0e23d2aad700278496877b43ba07640c6640743a0ba35",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:f261847c9d077cad4f11c6ba37b618c48a8ffd4ab451f6692f0cd7dddf408ce9",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:35c59037f02fe0912a135bf01931ffe12792a1c51c17002a76b15ef96b71ac59",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:7e6513085623d3415181ec4f7a08167e26dafa6010aafb1122717e09f7eb5b72",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:30b3662d2f836e64d309457458d1bd98b5a64c13ed5a14bb06f0c48af47f8baf",
+      "rule_id": "RP1",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3587b6b7fb6477499ac1c8343232946e74b79c2d132c6f3148ee14c35d284101",
+      "rule_id": "E2",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:2783949dd45c9d0eae8289384505eab210c493658e640d22ea00856b44af6bef",
+      "rule_id": "EA2",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:11d66528ea6335ca5c92193fb66701b804ac648fd861d31c4fdad3bb835a465e",
+      "rule_id": "EA2",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:4642e477da90e6e129d84306159ba341f479905a20063e86e0f5829b984dadc3",
+      "rule_id": "PE3",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6f6a250bd5c27fb846caea208b5ce6abe0e1532c32041e8422d761c6ed0a9861",
+      "rule_id": "PE3",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ef9563e2805639b87cd7fcffce4cf12282043c6e1470c68558f996d000e08de1",
+      "rule_id": "PE3",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:662a3eee1616673f8d4d6606ccb03fae2ecf30cb823ddba7703ff015541ed838",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6ba2fe7aca66bfa8ef8b581bf4a8f0f10c2eb07194771c4ed359b0a683928851",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:db65a93c35eb634139ba3bdc1c293a6b2cf2f007e07a75de86de134e433f05c3",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ca2dfce825ff13bfabe202de175c6b882677ad877c9c9251fe083192590902ca",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:aeece1375c142552cc65cf7761872bf716a3560279d19071647985ceaf78930c",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e2f8b9e4c401c172c12b30eadba80da9ad8e9058e35e71f21831f018b15e5360",
+      "rule_id": "P9",
+      "file": "references/llms-full.txt",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:612284911b6aae5ca77bb5c9adee8546f6bbe499b6e6d2b44f18dc504763d9f9",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:fc91521a045b5381dd84ee6cff1373462d990cf5d2b4c9bc15523195a83e8890",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9dd39b093b871b7f1792e1f5db2abbf6474d9de1a22e722bb61f0b0446d8f5cb",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

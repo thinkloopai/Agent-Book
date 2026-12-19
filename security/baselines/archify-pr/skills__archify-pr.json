@@ -1,0 +1,73 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:40cb651a07367e72f94675fe52fc1f92d80c7758138da0acb8be1a848aa66c2a",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:84bf149a132bfbc38e936507676d8902896ee241f5baff19de72686591de21ed",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9b6acffd5e825f0f407b300378881a91eddcfaf37fac93932e97036b57ac15ba",
+      "rule_id": "RP1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3d56deeff7233986230a166cfe22e4d9a62925246dde5667f06311afd1b01e00",
+      "rule_id": "RP1",
+      "file": "bin/archify-pr.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:4d3d65053a063316d80bda6d017d843c358525c769e45a4ffcbc6e27f8c7932c",
+      "rule_id": "RP1",
+      "file": "bin/archify-pr.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:0b977cf5cd4ea9bb750ee88c8ac22ce2875ceb403fa95478c66424686e83c920",
+      "rule_id": "EA2",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:032143ec18ac221b500409039a3281be576325a23b73dd314fa084508b76d760",
+      "rule_id": "EA2",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:9fd872a8de7590985e4b9d9001348547ac7e955253ec26c51becd81934e907c7",
+      "rule_id": "EA2",
+      "file": "bin/archify-pr.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b7163a79bbdf4a9f707c1f002f5f0259d18f8a4c1365b8acc1ab36426b0d8591",
+      "rule_id": "EA2",
+      "file": "bin/archify-pr.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b1364c6a39d2a2cabac2626dfe7d409b6307112355f6fee7bef0769dd7eb4ad3",
+      "rule_id": "RA2",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:752510c16d4eb4e6d4f7b7b39e2dd4bf1e2996c9f076308e8fb033f2ae79731c",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}

@@ -10,7 +10,7 @@ if ($Roles) { $Roles = @($Roles | ForEach-Object { $_ -split "," } | ForEach-Obj
 # ---- Edit these when you add packs (keep in sync with .claude-plugin/marketplace.json) ----
 $Repo        = "thinkloopai/Agent-Book"
 $Marketplace = "agent-book"
-$Mandatory   = @("core", "ponytail", "caveman", "token-optimizer")
+$Mandatory   = @("core", "ponytail", "caveman", "token-optimizer", "open-code-review", "graphify", "archify", "archify-pr")
 $DeveloperSkills = @("composition-patterns", "deploy-to-vercel", "react-best-practices", "react-native-skills", "react-view-transitions", "vercel-optimize", "writing-guidelines")   # third-party, one plugin per skill
 $MandatoryTools = @("rtk")   # programs, not plugins: installed below
 $Optional    = [ordered]@{
@@ -98,6 +98,7 @@ foreach ($r in $Roles) {
     claude plugin install "$r@$Marketplace" --scope user
     # Third-party packs that belong to a role
     if ($r -eq "designer")  { claude plugin install "ui-ux-pro-max@$Marketplace" --scope user }
+    if ($r -eq "security") { claude plugin install "shannon@$Marketplace" --scope user }
     if ($r -eq "developer") { foreach ($s in $DeveloperSkills) { claude plugin install "$s@$Marketplace" --scope user } }
 }
 

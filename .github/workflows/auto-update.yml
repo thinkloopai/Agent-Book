@@ -2,7 +2,7 @@ name: Auto-update third-party packs
 
 # Every day: check each third-party pack for a new version, scan it with NVIDIA SkillSpector,
 # and move the Agent Book to it if it adds no new HIGH/CRITICAL findings.
-# Employees then receive it automatically (marketplace autoUpdate is on).
+# Employees are then offered it once a day (marketplace autoUpdate is off: updates are ask-first).
 # If main is branch-protected, allow "github-actions[bot]" to push, or this job cannot commit.
 
 on:
