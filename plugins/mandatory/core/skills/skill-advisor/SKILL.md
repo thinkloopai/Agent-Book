@@ -12,7 +12,7 @@ The company Agent Book has one mandatory pack (`core`, which is already installe
 | `designer` | `/plugin install designer@agent-book` and `/plugin install ui-ux-pro-max@agent-book` | UI, UX, mockups, design systems, palettes, typography, accessibility, design handoff, "make it look like <brand>" |
 | `developer` | `/plugin install developer@agent-book`, plus any of `composition-patterns`, `deploy-to-vercel`, `react-best-practices`, `react-native-skills`, `react-view-transitions`, `vercel-optimize`, `writing-guidelines` (`/plugin install <name>@agent-book`) | Writing, reviewing or debugging code, library docs, React / React Native, Vercel deploys |
 | `tester` | `/plugin install tester@agent-book` | Test plans, test cases, QA, bug reports |
-| `security` | `/plugin install security@agent-book` | Secure code review, threat modeling, authorized pen testing |
+| `security` | `/plugin install security@agent-book` and `/plugin install shannon@agent-book` | Secure code review, threat modeling, authorized pen testing |
 
 ## What to do
 1. Work out which role the user's task belongs to.

@@ -68,6 +68,72 @@
       ]
     },
     {
+      "name": "open-code-review",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alibaba/open-code-review.git",
+        "path": "plugins/open-code-review/claude-code",
+        "sha": "814bc27283301154d6cc056709fe1df8de157870"
+      },
+      "description": "MANDATORY. AI code review of Git diffs with line-level comments (alibaba/open-code-review). Third-party, Apache-2.0. SkillSpector: SAFE, score 0 (2026-12-18, commit 814bc27).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "third-party",
+        "code-review"
+      ]
+    },
+    {
+      "name": "graphify",
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify",
+        "sha": "c07e1e5d635b12ef69eee3e6b0df28306e89d0ab"
+      },
+      "description": "MANDATORY. Turns folders of code, docs and media into a queryable knowledge graph; runs a local MCP server through uvx (graphifyy==0.9.130 from PyPI). Third-party, Apache-2.0. SkillSpector: CRITICAL, risk accepted by owner 2026-12-18 (see SCAN-LOG.md).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "third-party",
+        "accepted-risk",
+        "knowledge-graph"
+      ]
+    },
+    {
+      "name": "archify",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tt-a1i/archify.git",
+        "path": "archify",
+        "sha": "694919b8b402137380e97b4f65f0f9ae244cf622"
+      },
+      "description": "MANDATORY. Architecture diagrams and code-architecture analysis (tt-a1i/archify). Third-party, Apache-2.0. SkillSpector: CRITICAL, risk accepted by owner 2026-12-18 (see SCAN-LOG.md).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "third-party",
+        "accepted-risk",
+        "architecture"
+      ]
+    },
+    {
+      "name": "archify-pr",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tt-a1i/archify.git",
+        "path": "archify-pr",
+        "sha": "694919b8b402137380e97b4f65f0f9ae244cf622"
+      },
+      "description": "MANDATORY. Architecture diagrams for pull requests (tt-a1i/archify). Third-party, Apache-2.0. SkillSpector: HIGH, risk accepted by owner 2026-12-18 (see SCAN-LOG.md).",
+      "category": "mandatory",
+      "tags": [
+        "mandatory",
+        "third-party",
+        "accepted-risk",
+        "architecture"
+      ]
+    },
+    {
       "name": "designer",
       "source": "./plugins/optional/designer",
       "description": "OPTIONAL. Skills and agents for designers: UI review, brand references (awesome-design-md), accessibility, design handoff.",
@@ -240,6 +306,24 @@
       "tags": [
         "optional",
         "security"
+      ]
+    },
+    {
+      "name": "shannon",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/KeygraphHQ/shannon.git",
+        "path": "plugins/shannon",
+        "sha": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0"
+      },
+      "description": "OPTIONAL (security). Shannon autonomous white-box AI pentester for web apps and APIs. Only against systems the company owns or has written authorization to test. Third-party, AGPL-3.0 (check license). SkillSpector: CRITICAL, risk accepted by owner 2026-12-18 (see SCAN-LOG.md).",
+      "category": "optional",
+      "tags": [
+        "optional",
+        "security",
+        "third-party",
+        "accepted-risk",
+        "agpl"
       ]
     }
   ]

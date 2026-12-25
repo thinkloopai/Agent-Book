@@ -8,7 +8,7 @@ set -euo pipefail
 # ---- Edit these when you add packs (keep in sync with .claude-plugin/marketplace.json) ----
 REPO="thinkloopai/Agent-Book"
 MARKETPLACE="agent-book"
-MANDATORY=(core ponytail caveman token-optimizer)
+MANDATORY=(core ponytail caveman token-optimizer open-code-review graphify archify archify-pr)
 # Mandatory tools (programs, not plugins) are installed below: rtk
 OPTIONAL=(designer developer tester security)
 DEVELOPER_SKILLS=(composition-patterns deploy-to-vercel react-best-practices react-native-skills react-view-transitions vercel-optimize writing-guidelines)   # third-party, one plugin per skill
@@ -88,6 +88,7 @@ for r in "${ROLES[@]+"${ROLES[@]}"}"; do
     # Third-party packs that belong to a role
     case "$r" in
       designer)  claude plugin install "ui-ux-pro-max@$MARKETPLACE" --scope user ;;
+      security)  claude plugin install "shannon@$MARKETPLACE" --scope user ;;
       developer) for s in "${DEVELOPER_SKILLS[@]}"; do claude plugin install "$s@$MARKETPLACE" --scope user; done ;;
     esac
   else

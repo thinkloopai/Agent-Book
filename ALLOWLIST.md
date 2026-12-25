@@ -16,6 +16,9 @@ Scan results and owner decisions are in [SCAN-LOG.md](SCAN-LOG.md).
 | `ponytail` | GitHub `DietrichGebert/ponytail` @ `ebd8654` | Lean code and task tracking | PASS |
 | `caveman` | GitHub `JuliusBrussee/caveman` @ `41d4d9a` | Terse output, compression | CRITICAL, risk accepted by owner |
 | `token-optimizer` | GitHub `alexgreensh/token-optimizer` @ `21c31fe` | Token and session monitoring | CRITICAL, risk and license accepted by owner |
+| `open-code-review` | GitHub `alibaba/open-code-review` @ `814bc27`, `plugins/open-code-review/claude-code` | AI code review of Git diffs | PASS (SAFE, 0) |
+| `graphify` | GitHub `Graphify-Labs/graphify` @ `c07e1e5` | Codebase knowledge graph, local MCP server via `uvx graphifyy==0.9.130` | CRITICAL, risk accepted by owner |
+| `archify`, `archify-pr` | GitHub `tt-a1i/archify` @ `694919b`, `archify` and `archify-pr` | Architecture diagrams | CRITICAL / HIGH, risk accepted by owner |
 | `rtk` (program) | `winget` / `brew` | Filters CLI output | Findings accepted by owner |
 
 ### Optional (installed by role)
@@ -28,6 +31,7 @@ Scan results and owner decisions are in [SCAN-LOG.md](SCAN-LOG.md).
 | Vercel skills (one pack per skill) | Developer | GitHub `vercel-labs/agent-skills` @ `5a37a63`, `skills/<name>` | `composition-patterns`, `deploy-to-vercel`, `react-best-practices`, `react-native-skills`, `react-view-transitions`, `vercel-optimize`, `writing-guidelines` | Findings accepted by owner |
 | `tester` | Tester | `./plugins/optional/tester` | `test-plan` | Agent Book pack |
 | `security` | Security | `./plugins/optional/security` | `security-reviewer` agent | Agent Book pack |
+| `shannon` | Security | GitHub `KeygraphHQ/shannon` @ `ccd96a2`, `plugins/shannon` | Autonomous AI pentester (AGPL-3.0). Authorized targets only | CRITICAL, risk accepted by owner |
 
 Note on `design`: its logo script sends `ATLASCLOUD_API_KEY`, `MUAPI_API_KEY` or `UBERLLM_API_KEY` to non-approved image APIs. Do not set those keys unless the providers are approved.
 

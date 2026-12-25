@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "scanner_version": "2.13.7",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:3e1116ab2b2ccfe1e621b715412a98d2e7d5aed833098f7ec8d304b83da6a65e",
+      "rule_id": "AE4",
+      "file": "locales/ru.json",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3146a85f7b7ccf7e723b0966d6f64fa2332e38e9e40264feb7f6ae0c82723e49",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:aa22146bd7676a05fddf5582614268bbc6c582320b4d4f80caaa3d56de997a2f",
+      "rule_id": "RP1",
+      "file": "modules/code-analysis/docs/EXTERNAL-DIAGNOSTICS.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3137c2014ced4c4e84530e8c3959308c8178e1de50b491764bf9cf4489af36b7",
+      "rule_id": "E2",
+      "file": "bin/archify.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:19c1f64744a9e1a9b54d0fe3a07f04b54c4ca1754574634c2b9d7b4943672fb3",
+      "rule_id": "E1",
+      "file": "modules/code-analysis/bin/import-review.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:988710ddb2a6603af26df04ef1ec2228b3658dec46ccd4284d4f97e7dbaf95db",
+      "rule_id": "E1",
+      "file": "modules/code-analysis/test/import-review.test.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a8930e1db44b5cf37a9a44af3a6382097d1aec158048801cbe9b36cc23ad65a7",
+      "rule_id": "E1",
+      "file": "modules/code-analysis/test/import-review.test.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:abd174dad4b0532fe9c25b779671e023ad45419c88a2093c5593d90a6c040d61",
+      "rule_id": "EA3",
+      "file": "assets/template.html",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e5facad589e37f674fa9e671d50f5ef4d1ee6759b7aaea71adca12908f1030cc",
+      "rule_id": "EA4",
+      "file": "modules/code-analysis/docs/TECH-GUIDE.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e02b5b6dfe25543e14677bcabda7f63477c1d018f2f580c2a2defcb3eadc5377",
+      "rule_id": "EA2",
+      "file": "modules/code-analysis/extract/py/upstream/parser/parser.ts",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b6236b6347a9ee724dcaaf3d5d7db926a89704615f3ea1dde12546e58ff8eae4",
+      "rule_id": "OH1",
+      "file": "modules/code-analysis/test/task-command-shell.test.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:41f2df6e30666566ceb1ba66849a515f270d75ca08cae38ddfb2a0d6db2926f6",
+      "rule_id": "PE3",
+      "file": "explainer/sources.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:ffd78d70369c5d572cbc2a3256488442be6cafba39f2e36563de0d85ecef1d9f",
+      "rule_id": "PE3",
+      "file": "explainer/sources.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b59dde25b7139fceeaa39c7f6d8b3c6ee9f27c0f5494a4e8f519686144e2b96c",
+      "rule_id": "PE3",
+      "file": "modules/code-analysis/test/interactive.test.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:5336e694d2dfa5b04b48d255542e46603358b4f12ec69e6778904fe250024706",
+      "rule_id": "RA2",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:80ac57868698513b1dbf6a2fe05eeaf460818e7a18e6ee9e87dd86f07af5b6fc",
+      "rule_id": "SC1",
+      "file": "modules/code-analysis/package.json",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:6cba088e0e061df395c4793497b9d0284eff7d35a220dcf775d024daa16c25ed",
+      "rule_id": "SC1",
+      "file": "modules/code-analysis/package.json",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:0a9de6ce4f745380573236409149801542a21b30bf8b226f7d293dcb0332c092",
+      "rule_id": "SC1",
+      "file": "modules/code-analysis/package.json",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b45fe516d6fbcbf5d15d6e46010cef7cbb95cdca22c16f62492adabea94d5a4f",
+      "rule_id": "SC1",
+      "file": "modules/code-analysis/package.json",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:c5a45f796121db2eb7c0a199b5a05702bcca2e768bb53b15f1a4452e58c38ef1",
+      "rule_id": "P6",
+      "file": "explainer/check.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:18e822d7ebf898a86a42cae30aab55dff67a13324e47059d6316ad76547fc9b8",
+      "rule_id": "P6",
+      "file": "explainer/diagrams.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:157e5a438f68ca44640a0052a809eec30b2e107619567862b573c3451b9ab7e1",
+      "rule_id": "P6",
+      "file": "explainer/reader.js",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:98e7805c484740c664c1f165bba770f9d7e6e47a18329b22ab1d4a97a7c37b54",
+      "rule_id": "P6",
+      "file": "modules/code-analysis/evaluate/rules/architecture/boundary.mjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:153a8a6817e6de43951dd5181f28b8bd8b795a4f1ca848d8a7c80bd69feb3bd9",
+      "rule_id": "YR4",
+      "file": "assets/template.html",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:e5ada0f2a89063cf4d00d551288f2dfe329789f80fe1e33bd8f0f9df82ddd55a",
+      "rule_id": "YR4",
+      "file": "modules/code-analysis/vendor/deps.cjs",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:47505a51ec43564c9a70f8982110304304a9980e6890f194f053f84624f88374",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:1d50bac83bb4d95c09e2ab540291f56a2e99494fa516a573bb20e9c91252a9d9",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:a778d385af875c4a0abd5da8bb3cf9899cab2cdbf3adfd3e4875eca813d68dd8",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:3b6f0c27af5e3da226507314e472b74a6a3bbb560ed8ae32b425d9699adcfa9d",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:92a302ea2d86fb52e7b5a4f1bb0946b83aabdb23cdd4d0b74ab74dead4ee3d57",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:051595327820f5366d3f0d0fe83474a4016c008660158c24652c7ef15cf5a3dd",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    },
+    {
+      "hash": "sha256:b6728fcfc470d68ecdf1b708e5f5256bcd93f9b754423d5c8cd79445f240eab4",
+      "rule_id": "AE1",
+      "file": "SKILL.md",
+      "reason": "Accepted by the Agent Book owner"
+    }
+  ]
+}
